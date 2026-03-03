@@ -1,0 +1,6 @@
+CREATE TABLE diary (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255),
+  content CLOB,
+  upddate TIMESTAMP
+);
